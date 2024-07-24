@@ -1,0 +1,1 @@
+copyright by 2024-2025 © ADIVSTUDIO 
